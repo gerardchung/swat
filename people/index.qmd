@@ -34,15 +34,6 @@ page-layout: full
 ::: {.grid-card}
 
 
-![](images/tay-darren/avatar.jpeg){.profile-img}
-
-#### Darren Tay
-Social Work Undergraduate
-:::
-
-::: {.grid-card}
-
-
 ![](images/neo-jiexiang/avatar.jpg){.profile-img}
 
 #### Neo Jie Xiang
